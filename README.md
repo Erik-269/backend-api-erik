@@ -2,9 +2,9 @@
 
 ## Descripción
 
-Backend desarrollado para un Sistema de Gestión de Incidentes (Help Desk), utilizando Node.js, Express y MongoDB.
+Backend desarrollado para un Sistema de Gestión de Incidentes (Help Desk) utilizando Node.js, Express y MongoDB.
 
-El sistema permite gestionar tickets mediante una API REST realizando las operaciones CRUD:
+El sistema permite gestionar tickets mediante una API REST implementando las operaciones CRUD:
 
 - Crear tickets.
 - Consultar tickets.
@@ -22,32 +22,68 @@ El sistema permite gestionar tickets mediante una API REST realizando las operac
 
 ## Estructura del proyecto
 
-- controllers: contiene la lógica de los tickets.
-- models: contiene el modelo Ticket.
-- routes: contiene las rutas de la API.
-- server.js: archivo principal del servidor.
-- .env: configuración del proyecto.
+```
+backend-api-erik/
+│
+├── controllers/
+│   └── ticketController.js
+├── models/
+│   └── Ticket.js
+├── routes/
+│   └── ticketRoutes.js
+├── .env
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── README.md
+└── server.js
+```
+
+## Instalación
+
+1. Clonar el repositorio.
+2. Instalar las dependencias:
+
+```bash
+npm install
+```
+
+3. Configurar el archivo `.env` con la conexión a MongoDB.
+
+4. Ejecutar el servidor:
+
+```bash
+npm run dev
+```
+
+## Dependencias
+
+- express
+- mongoose
+- dotenv
+- cors
+- nodemon
 
 ## Endpoints disponibles
 
-GET /api/tickets  
+### GET /api/tickets
 Obtiene todos los tickets.
 
-GET /api/tickets/:id  
+### GET /api/tickets/:id
 Obtiene un ticket por ID.
 
-POST /api/tickets  
+### POST /api/tickets
 Crea un nuevo ticket.
 
-PUT /api/tickets/:id  
-Actualiza un ticket.
+### PUT /api/tickets/:id
+Actualiza un ticket existente.
 
-DELETE /api/tickets/:id  
+### DELETE /api/tickets/:id
 Elimina un ticket.
 
 ## Pruebas
 
-Las pruebas fueron realizadas utilizando Postman verificando las respuestas en formato JSON.
+Las pruebas de la API fueron realizadas utilizando Postman, verificando correctamente las operaciones GET, GET por ID, POST, PUT y DELETE mediante respuestas en formato JSON.
 
 ## Autor
 
