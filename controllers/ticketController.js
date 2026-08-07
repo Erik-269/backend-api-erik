@@ -1,4 +1,4 @@
-const Ticket = require("../models/Ticket");
+const Ticket = require("../models/ticket");
 
 // Obtener todos los tickets
 const obtenerTickets = async (req, res) => {
